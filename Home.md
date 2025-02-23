@@ -1,2 +1,4 @@
-Welcome to the 22it010 wiki!
+1) Github install
 ![image](https://github.com/user-attachments/assets/a51a6994-cbd2-4797-88aa-d3a136f608b8)
+2) Docker install
+![image](https://github.com/user-attachments/assets/12dceb24-7e8b-4ff7-b4bc-fe745f64d3b0)
