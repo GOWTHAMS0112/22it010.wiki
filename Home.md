@@ -1,4 +1,5 @@
-Step 1-Github install
+Step 1-Git install
 ![image](https://github.com/user-attachments/assets/a51a6994-cbd2-4797-88aa-d3a136f608b8)
 Step 2-Docker install
 ![image](https://github.com/user-attachments/assets/12dceb24-7e8b-4ff7-b4bc-fe745f64d3b0)
+Step 3-
