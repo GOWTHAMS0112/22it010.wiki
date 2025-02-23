@@ -8,5 +8,8 @@ Step 4-Text Document
 ![image](https://github.com/user-attachments/assets/509fd297-163b-4b27-a00f-5dc7115e0990)
 Step 5-git username and email
 ![image](https://github.com/user-attachments/assets/21a86f68-1c29-4287-beb7-4c383f2938a5)
+Step 6-Added text file in cmd
+![image](https://github.com/user-attachments/assets/f5e1a0b6-b6db-40ce-b626-c995c3fb484e)
+
 
 
