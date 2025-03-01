@@ -8,6 +8,11 @@ step 4 :  docker cmd nginx
 ![image](https://github.com/user-attachments/assets/be7079b2-7854-42d1-be08-f0d1cade35dc)
 step 5 : docker pull hello-world
 ![image](https://github.com/user-attachments/assets/f921a043-aeb2-41ce-a793-3d5900987c00)
+step 6 : docker rmi hello-world
+![image](https://github.com/user-attachments/assets/72443cd4-ebbd-4aef-94d6-df0fdaf07094)
+step 7 : docker rmi download
+![image](https://github.com/user-attachments/assets/8106df31-44fa-4961-bebf-1d9b1d7e687f)
+
 
 
 
