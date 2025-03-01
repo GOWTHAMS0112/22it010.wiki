@@ -24,6 +24,11 @@ step 12 : docker/getting started
 ![image](https://github.com/user-attachments/assets/e762ce55-f5d9-458c-9caf-64b0b1283aa0)
 step 13 : docker pull getting/started
 ![image](https://github.com/user-attachments/assets/f24a6d00-b3a3-4434-8fe3-33a14280432b)
+step 14 : docker pull getting/started big image
+![image](https://github.com/user-attachments/assets/ecdffaa2-e67b-499f-b171-c73476079c33)
+step 15 : docker ps
+![image](https://github.com/user-attachments/assets/2fd79c01-3d2a-4cc7-943d-6d77c3b6331f)
+
 
 
 
