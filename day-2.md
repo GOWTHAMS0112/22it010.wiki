@@ -24,6 +24,9 @@ step 12 : docker rm const id del
 ![image](https://github.com/user-attachments/assets/1758b4bd-1706-4575-a43a-4c9a0f22e87a)
 step 13 : docker/getting started
 ![image](https://github.com/user-attachments/assets/e762ce55-f5d9-458c-9caf-64b0b1283aa0)
+step 14 : docker pull getting/started
+![image](https://github.com/user-attachments/assets/f24a6d00-b3a3-4434-8fe3-33a14280432b)
+
 
 
 
