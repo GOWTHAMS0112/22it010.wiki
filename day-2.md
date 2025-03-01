@@ -36,6 +36,10 @@ step 16 : localhost:10
 ![image](https://github.com/user-attachments/assets/642cf60a-669c-4277-8f02-b50ae236c500)
 step 19 : running hello world
 ![image](https://github.com/user-attachments/assets/ca95f0e6-7f66-4793-9932-d68d3511648b)
+step 20 : hello world
+![image](https://github.com/user-attachments/assets/9a75b8d0-4016-4c8a-a5fa-7fcacd346856)
+step 21 : name and details in chrome
+![image](https://github.com/user-attachments/assets/b8fb51f3-dd66-49b7-bad8-c4bda8114c76)
 
 
 
