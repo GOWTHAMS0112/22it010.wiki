@@ -20,6 +20,9 @@ step 10 : docker container ls
 ![image](https://github.com/user-attachments/assets/d6bf9494-294e-4694-9fbc-6bba46fc7d04)
 step 11 : docker ps -a
 ![image](https://github.com/user-attachments/assets/a92738df-b276-4079-bd0c-9689f3babd7a)
+step 12 : docker rm const id del
+![image](https://github.com/user-attachments/assets/1758b4bd-1706-4575-a43a-4c9a0f22e87a)
+
 
 
 
