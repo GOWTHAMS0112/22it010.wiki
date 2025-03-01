@@ -32,8 +32,11 @@ step 16 : localhost:10
 ![image](https://github.com/user-attachments/assets/acd43849-4117-4119-9642-c683cf7c2bfb)
 ### step 17 : docker login
 ![image](https://github.com/user-attachments/assets/ac1bf9a4-c7ba-4bdc-b908-1559345a0e2e)
-### ster 18 : docker logout
+### step 18 : docker logout
 ![image](https://github.com/user-attachments/assets/642cf60a-669c-4277-8f02-b50ae236c500)
+step 19 : running hello world
+![image](https://github.com/user-attachments/assets/ca95f0e6-7f66-4793-9932-d68d3511648b)
+
 
 
 
