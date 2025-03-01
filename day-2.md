@@ -22,6 +22,9 @@ step 11 : docker ps -a
 ![image](https://github.com/user-attachments/assets/a92738df-b276-4079-bd0c-9689f3babd7a)
 step 12 : docker rm const id del
 ![image](https://github.com/user-attachments/assets/1758b4bd-1706-4575-a43a-4c9a0f22e87a)
+step 13 : docker/getting started
+![image](https://github.com/user-attachments/assets/e762ce55-f5d9-458c-9caf-64b0b1283aa0)
+
 
 
 
