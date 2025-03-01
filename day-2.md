@@ -14,7 +14,7 @@ step 7 : docker pull hello-world in terminal
 ![image](https://github.com/user-attachments/assets/862ae863-465d-4a55-a36a-3e4f63379880)
 step 8 : docker run hello-world
 ![image](https://github.com/user-attachments/assets/8fea3e9c-4f5c-48d0-9aa3-fdf970a8a023)
-step 9 : docker rmi download
+step 9 : docker rmi delete
 ![image](https://github.com/user-attachments/assets/8106df31-44fa-4961-bebf-1d9b1d7e687f)
 
 
