@@ -6,4 +6,7 @@ step 3 : docker image in cmd
 ![image](https://github.com/user-attachments/assets/b41e6c94-0f0f-4b88-a991-58b132b48b04)
 step 4 :  docker cmd nginx
 ![image](https://github.com/user-attachments/assets/be7079b2-7854-42d1-be08-f0d1cade35dc)
+step 5 : docker pull hello-world
+![image](https://github.com/user-attachments/assets/29fb7c37-e89e-4aae-a61a-f9f66d2d0c08)
+
 
