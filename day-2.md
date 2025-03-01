@@ -18,6 +18,9 @@ step 9 : docker rmi delete
 ![image](https://github.com/user-attachments/assets/8106df31-44fa-4961-bebf-1d9b1d7e687f)
 step 10 : docker container ls
 ![image](https://github.com/user-attachments/assets/d6bf9494-294e-4694-9fbc-6bba46fc7d04)
+step 11 : docker ps -a
+![image](https://github.com/user-attachments/assets/a92738df-b276-4079-bd0c-9689f3babd7a)
+
 
 
 
