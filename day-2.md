@@ -28,6 +28,9 @@
 ![image](https://github.com/user-attachments/assets/ecdffaa2-e67b-499f-b171-c73476079c33)
 ### step 15 : docker ps
 ![image](https://github.com/user-attachments/assets/2fd79c01-3d2a-4cc7-943d-6d77c3b6331f)
+step 16 : localhost:10
+![image](https://github.com/user-attachments/assets/acd43849-4117-4119-9642-c683cf7c2bfb)
+
 
 
 
