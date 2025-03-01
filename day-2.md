@@ -30,9 +30,9 @@
 ![image](https://github.com/user-attachments/assets/2fd79c01-3d2a-4cc7-943d-6d77c3b6331f)
 step 16 : localhost:10
 ![image](https://github.com/user-attachments/assets/acd43849-4117-4119-9642-c683cf7c2bfb)
-step 17 : docker login
+### step 17 : docker login
 ![image](https://github.com/user-attachments/assets/ac1bf9a4-c7ba-4bdc-b908-1559345a0e2e)
-ster 18 : docker logout
+### ster 18 : docker logout
 ![image](https://github.com/user-attachments/assets/642cf60a-669c-4277-8f02-b50ae236c500)
 
 
